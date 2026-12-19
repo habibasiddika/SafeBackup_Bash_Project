@@ -23,10 +23,8 @@ Backup creation, checksum generation, backup listing, verification, restore prev
 ### Bash Usage
 Variables, functions, loops, conditionals, case statements, read, file tests, command-line arguments, pipelines, and redirection. Utilities: tar, sha256sum, find, date, du, awk, head, sort, wc.
 
-### Proposed Responsibilities
+### Responsibilities
 - Lamia Rahman Pritha: Menu interface, input handling, integration.
 - Ruhi Jannat Suvenir: Backup creation and archive listing.
 - Habiba Siddika: Checksum verification and integrity testing.
 - Sanjida Akter Anika: Restore module, validation testing, documentation.
-
-Update this division to match each member's actual completed work.
