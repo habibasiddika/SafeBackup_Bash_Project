@@ -38,10 +38,8 @@ SafeBackup_Bash_Project/
 │       ├── notes.txt
 │       ├── project.txt
 │       └── docs/readme.txt
-├── tests/
-│   └── test.sh              # Automated test script
-└── report/
-    └── SafeBackup_Project_Report.pdf   # Final project report
+└── tests/
+    └── test.sh              # Automated test script
 ```
 
 ## Safety
